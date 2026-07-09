@@ -1,0 +1,71 @@
+<header class="header-nav">
+    <div class="nav-container">
+        <a href="index.html" class="logo-container">
+            <img class="logo-img" src="https://i.postimg.cc/B6w8Hj7g/Whats-App-Image-2026-07-07-at-11-49-08-AM.jpg" alt="KarevioStudio Logo">
+            <span class="logo-text gradient-text">KarevioStudio</span>
+        </a>
+        <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link active">Home</a></li>
+            <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+            <li><a href="services.html" class="nav-link">Services</a></li>
+            <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="faq.html" class="nav-link">FAQ</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+            <li><a href="contact.html" class="cta-btn">Let's Talk</a></li>
+        </ul>
+        <button class="menu-toggle" aria-label="Toggle navigation menu">
+            <span class="menu-bar"></span>
+            <span class="menu-bar"></span>
+            <span class="menu-bar"></span>
+        </button>
+    </div>
+</header>
+```
+
+#### Footer Section Structure (Included in every page)
+```html
+<footer class="site-footer">
+    <div class="footer-top">
+        <div class="footer-brand">
+            <div class="logo-container">
+                <img class="logo-img" src="https://i.postimg.cc/B6w8Hj7g/Whats-App-Image-2026-07-07-at-11-49-08-AM.jpg" alt="KarevioStudio Logo">
+                <span class="logo-text gradient-text">KarevioStudio</span>
+            </div>
+            <p>Crafting high-end, visual-first narratives and architectural transformations using cinematic video production and design.</p>
+        </div>
+        <div class="footer-links-col">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+            </ul>
+        </div>
+        <div class="footer-links-col">
+            <h4>Our Services</h4>
+            <ul>
+                <li><a href="services.html">Book Trailers</a></li>
+                <li><a href="services.html">AI Renovations</a></li>
+                <li><a href="services.html">Flyer Design</a></li>
+                <li><a href="services.html">Book Mockups</a></li>
+            </ul>
+        </div>
+        <div class="footer-links-col">
+            <h4>Stay Connected</h4>
+            <ul>
+                <li><a href="https://www.instagram.com/kareviostudio" target="_blank" rel="noopener">Instagram</a></li>
+                <li><a href="mailto:kareviostudio@gmail.com">kareviostudio@gmail.com</a></li>
+                <li><a href="https://wa.me/2349066311681" target="_blank" rel="noopener">WhatsApp</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 KarevioStudio. All Rights Reserved.</p>
+        <p>Crafting Excellence.</p>
+    </div>
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+    </button>
+</footer>

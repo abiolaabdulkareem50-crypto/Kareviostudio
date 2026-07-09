@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Karevio AI Assistant Styling -->
+<link rel="stylesheet" href="chatbot.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Let's Collaborate</title>
+    <link rel="icon" type="image/jpeg" href="https://i.postimg.cc/B6w8Hj7g/Whats-App-Image-2026-07-07-at-11-49-08-AM.jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <header class="header-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo-container">
+                <img class="logo-img" src="https://i.postimg.cc/B6w8Hj7g/Whats-App-Image-2026-07-07-at-11-49-08-AM.jpg" alt="KarevioStudio Logo">
+                <span class="logo-text gradient-text">KarevioStudio</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                <li><a href="contact.html" class="cta-btn">Let's Talk</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Toggle navigation menu">
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="page-container">
+        <div class="page-header">
+            <h1 class="gradient-text">Connect With Us</h1>
+            <p>Tell us about your project requirements, goals, and schedule expectations.</p>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-info reveal">
+                <!-- Box 1 -->
+                <div class="contact-method glass-card">
+                    <div class="contact-method-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </div>
+                    <div class="contact-method-text">
+                        <h3>Instagram Presence</h3>
+                        <a href="https://www.instagram.com/kareviostudio" target="_blank" rel="noopener">@kareviostudio</a>
+                    </div>
+                </div>
+
+                <!-- Box 2 -->
+                <div class="contact-method glass-card">
+                    <div class="contact-method-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    </div>
+                    <div class="contact-method-text">
+                        <h3>Direct Email</h3>
+                        <a href="mailto:kareviostudio@gmail.com">kareviostudio@gmail.com</a>
+                    </div>
+                </div>
+
+                <!-- Box 3 -->
+                <div class="contact-method glass-card">
+                    <div class="contact-method-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </div>
+                    <div class="contact-method-text">
+                        <h3>WhatsApp Direct Line</h3>
+                        <a href="https://wa.me/2349066311681" target="_blank" rel="noopener">09066311681</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form glass-card reveal">
+                <form id="collabForm" action="https://formspree.io/f/xqevooqy" method="POST">
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <input class="form-input" type="text" id="custName" name="name" placeholder=" " required>
+                            <label class="form-label" for="custName">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input class="form-input" type="email" id="custEmail" name="email" placeholder=" " required>
+                            <label class="form-label" for="custEmail">Email Address</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <select class="form-input" id="projType" name="project_type" required>
+                            <option value="" disabled selected hidden></option>
+                            <option value="book_trailer">Book Trailer Video</option>
+                            <option value="ai_renovation">AI Space Renovation</option>
+                            <option value="graphic_design">Graphic / Flyer Design</option>
+                            <option value="book_mockups">Book Cover / Mockups</option>
+                        </select>
+                        <label class="form-label" style="top: -0.65rem; left: 0.8rem; font-size: 0.8rem; color: var(--accent-primary); background: var(--bg-primary); padding: 0 0.4rem;" for="projType">Service Request Type</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea class="form-input" id="projMsg" name="message" placeholder=" " required></textarea>
+                        <label class="form-label" for="projMsg">Project Vision details...</label>
+                    </div>
+                    <button type="submit" class="cta-btn" style="width: 100%; justify-content: center;">Send Message</button>
+
+                    <div class="contact-map-wrapper">
+                        <!-- Dark minimalist map integration fallback -->
+                        <iframe width="100%" height="100%" frameborder="0" style="border:0;" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1012543.1418804928!2d3.0116857999999997!3d6.5243793!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103b8b2ae68280c1%3A0xdc3e87a0746702e!2sLagos!5e0!3m2!1sen!2sng!4v1700000000000!5m2!1sen!2sng&theme=dark" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="logo-container">
+                    <img class="logo-img" src="https://i.postimg.cc/B6w8Hj7g/Whats-App-Image-2026-07-07-at-11-49-08-AM.jpg" alt="KarevioStudio Logo">
+                    <span class="logo-text gradient-text">KarevioStudio</span>
+                </div>
+                <p>Crafting high-end, visual-first narratives and architectural transformations using cinematic video production and design.</p>
+            </div>
+            <div class="footer-links-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-col">
+                <h4>Our Services</h4>
+                <ul>
+                    <li><a href="services.html">Book Trailers</a></li>
+                    <li><a href="services.html">AI Renovations</a></li>
+                    <li><a href="services.html">Flyer Design</a></li>
+                    <li><a href="services.html">Book Mockups</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-col">
+                <h4>Stay Connected</h4>
+                <ul>
+                    <li><a href="https://www.instagram.com/kareviostudio" target="_blank" rel="noopener">Instagram</a></li>
+                    <li><a href="mailto:kareviostudio@gmail.com">kareviostudio@gmail.com</a></li>
+                    <li><a href="https://wa.me/2349066311681" target="_blank" rel="noopener">WhatsApp</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 KarevioStudio. All Rights Reserved.</p>
+            <p>Crafting Excellence.</p>
+        </div>
+        <button class="back-to-top" id="backToTop" aria-label="Back to top">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+        </button>
+    </footer>
+
+    <script src="script.js"></script>
+<!-- Local Javascript Modules -->
+    <script src="script.js"></script>
+    <!-- Karevio AI Assistant Module -->
+    <script src="chatbot.js"></script>
+</body>
+</html>
